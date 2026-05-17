@@ -1,0 +1,25 @@
+# Dipendenze Node.js
+node_modules/
+
+# Variabili d'ambiente – NON committare mai file .env con credenziali reali
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Configurazione locale Vercel CLI
+.vercel/
+
+# -------------------------------------------------------
+# Artefatti di build (generati da npm run build)
+# NON modificare manualmente: vengono rigenerati ad ogni build
+# -------------------------------------------------------
+**/*.min.html
+css/style.min.css
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# Log
+npm-debug.log*

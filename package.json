@@ -1,0 +1,16 @@
+{
+  "name": "brightflow-digital",
+  "version": "1.0.0",
+  "description": "BrightFlow Digital – Sito statico per startup di servizi digitali",
+  "scripts": {
+    "build": "sass css/style.scss css/style.min.css --style compressed --no-source-map && node scripts/build.js",
+    "watch": "sass css/style.scss css/style.css --watch"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "^7.2.0",
+    "sass": "^1.77.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
